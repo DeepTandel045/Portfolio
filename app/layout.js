@@ -3,8 +3,8 @@ import './globals.css';
 
 export const metadata = {
   title: 'Deep Tandel | IT Undergraduate & Full-Stack Developer',
-  description: 'Portfolio of Deep Tandel - Information Technology undergraduate at CHARUSAT, creator of FoodLens, with expertise in C++, Python, FastAPI, React, DBMS, OCR, and AI-powered applications.',
-  keywords: ['Deep Tandel', 'FoodLens', 'CHARUSAT', 'IT Undergraduate', 'Full-Stack Developer', 'FastAPI', 'Python', 'React', 'C++', 'DBMS', 'OCR'],
+  description: 'Portfolio of Deep Tandel - Information Technology undergraduate at CHARUSAT, creator of FoodLens, Yuvalay, and LearnDB, and Cybersecurity Intern at CodeAlpha with expertise in C++, Python, FastAPI, React, Laravel, PHP, MySQL, OCR, and AI-powered applications.',
+  keywords: ['Deep Tandel', 'FoodLens', 'Yuvalay', 'LearnDB', 'CodeAlpha', 'CHARUSAT', 'IT Undergraduate', 'Full-Stack Developer', 'FastAPI', 'Python', 'React', 'Laravel', 'PHP', 'MySQL', 'Vite', 'C++', 'DBMS', 'OCR'],
   authors: [{ name: 'Deep Tandel' }],
 };
 

@@ -138,14 +138,17 @@ const skills = [
   { title: 'C++', icon: 'https://cdn.simpleicons.org/cplusplus/00599C', category: 'languages' },
   { title: 'Python', icon: 'https://cdn.simpleicons.org/python/3776AB', category: 'languages' },
   { title: 'JavaScript', icon: 'https://cdn.simpleicons.org/javascript/F7DF1E', category: 'languages' },
+  { title: 'PHP', icon: 'https://cdn.simpleicons.org/php/777BB4', category: 'languages' },
 
   // Backend & APIs
   { title: 'FastAPI', icon: 'https://cdn.simpleicons.org/fastapi/009688', category: 'backend' },
+  { title: 'Laravel', icon: 'https://cdn.simpleicons.org/laravel/FF2D20', category: 'backend' },
   { title: 'REST APIs', icon: 'https://cdn.simpleicons.org/openapiinitiative/6BA539', category: 'backend' },
   { title: 'Open Food Facts', icon: 'https://cdn.simpleicons.org/fastapi/009688', category: 'backend' },
 
   // Frontend
   { title: 'React', icon: 'https://cdn.simpleicons.org/react/61DAFB', category: 'frontend' },
+  { title: 'Vite', icon: 'https://cdn.simpleicons.org/vite/646CFF', category: 'frontend' },
   { title: 'HTML5', icon: 'https://cdn.simpleicons.org/html5/E34F26', category: 'frontend' },
   { title: 'CSS3', icon: 'https://cdn.simpleicons.org/css/1572B6', category: 'frontend' },
 

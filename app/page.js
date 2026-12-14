@@ -4,6 +4,7 @@ import About from '@/components/About';
 import Skills from '@/components/Skills';
 import Activity from '@/components/Activity';
 import Projects from '@/components/Projects';
+import Experience from '@/components/Experience';
 import Contact from '@/components/Contact';
 import Footer from '@/components/Footer';
 import IntroLoader from '@/components/IntroLoader';
@@ -57,6 +58,7 @@ export default function Home() {
       <Skills />
       <Activity />
       <Projects />
+      <Experience />
       <Contact />
       <Footer />
     </main>

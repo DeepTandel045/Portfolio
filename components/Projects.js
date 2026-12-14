@@ -6,36 +6,48 @@ import styled, { keyframes } from 'styled-components';
 const projects = [
   {
     image: 'https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1200&q=80',
-    title: 'FoodLens — AI Food Intelligence',
-    description: 'Full-stack food intelligence platform analyzing packaged food via barcode scanning, Open Food Facts API, OCR label extraction, and personalized AI food scoring.',
-    tags: ['FastAPI', 'Python', 'React', 'Open Food Facts API', 'OCR', 'Tesseract', 'OpenCV', 'LLM APIs'],
+    title: 'FoodLens — AI-Powered Food Intelligence Platform',
+    description: 'Full-stack food intelligence platform helping users make informed food choices through barcode scanning, OCR-based label extraction, nutritional analysis, and AI-powered explanations.',
+    tags: ['React', 'FastAPI', 'Python', 'OCR', 'OpenCV', 'MySQL'],
     demo: 'https://github.com/DeepTandel045',
     code: 'https://github.com/DeepTandel045',
     features: [
-      'Full-stack food intelligence platform analyzing packaged foods using barcode scanning, Open Food Facts API, and OCR label extraction.',
-      'FastAPI backend with user authentication, profile management, dietary preferences, product analysis, and database integration.',
-      'Nutrition, ingredient, additive, allergen, and personalized food-score analysis empowering informed food choices.',
-      'AI-powered explanations and recommendations while maintaining deterministic numerical food-scoring algorithms.',
-      'Features for product comparison, healthier alternatives, scan history, shopping-basket analysis, and nutrition dashboards.'
+      'Built to help users make informed food choices by analyzing packaged food through barcode scanning, OCR-based label extraction, and nutritional analysis.',
+      'Developed a full-stack application using React, FastAPI, databases, Open Food Facts API, and AI-powered explanations with personalized recommendations.',
+      'Gained practical experience in API integration, OCR, computer vision, backend development, database management, and AI-assisted application development.'
     ],
-    challenges: 'Designing a hybrid food analysis engine combining deterministic numerical scoring algorithms with generative LLM APIs for personalized dietary guidance.',
-    architecture: 'React frontend interacting with a FastAPI REST backend integrated with OpenCV/Tesseract OCR, Open Food Facts API, and PostgreSQL/SQLite database storage.'
+    challenges: 'Designing an accurate hybrid analysis pipeline combining OCR-based label extraction, external Open Food Facts API data, and AI-assisted personalized explanations.',
+    architecture: 'React frontend communicating with a FastAPI REST backend integrated with OpenCV OCR, Open Food Facts API, and MySQL database storage.'
+  },
+  {
+    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1200&q=80',
+    title: 'Yuvalay — Youth Community Platform',
+    description: 'Community-focused platform for young people to connect, learn, create, explore opportunities, and participate in cultural activities.',
+    tags: ['Laravel', 'PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
+    demo: 'https://github.com/DeepTandel045',
+    code: 'https://github.com/DeepTandel045',
+    features: [
+      'Developed a community-focused platform for young people to connect, learn, create, explore opportunities, and participate in cultural activities.',
+      'Built a semi-dynamic website using Laravel, PHP, and MySQL, focusing on website structure, interface design, and content organization.',
+      'Gained practical experience in PHP development, Laravel framework, database integration, website architecture, and user experience design.'
+    ],
+    challenges: 'Structuring dynamic community content and opportunities into an intuitive, responsive interface backed by clean relational database models.',
+    architecture: 'Laravel MVC web application in PHP backed by a MySQL relational database and responsive HTML, CSS, and JavaScript templates.'
   },
   {
     image: 'https://images.unsplash.com/photo-1544383835-bda2bc66a55d?auto=format&fit=crop&w=1200&q=80',
-    title: 'SQL Query Developer & Relational DBMS',
-    description: 'Relational database engineering project featuring complex SQL queries, database normalization, schema design, and query performance optimization.',
-    tags: ['MySQL', 'PostgreSQL', 'SQLite', 'DBMS', 'SQL', 'Query Optimization'],
+    title: 'LearnDB — Interactive Database Learning Platform',
+    description: 'Interactive learning platform helping students understand database concepts and practice SQL through structured learning resources.',
+    tags: ['React', 'Vite', 'JavaScript', 'SQL'],
     demo: 'https://github.com/DeepTandel045',
     code: 'https://github.com/DeepTandel045',
     features: [
-      'Developed complex SQL queries for efficient data retrieval and relational database management.',
-      'Worked with normalized database structures (1NF to 3NF/BCNF) and applied query optimization techniques.',
-      'Gained hands-on experience with schema design, multi-table JOINs, aggregations, window functions, and nested subqueries.',
-      'Executed performance benchmarks, index strategy design, and query execution plan tuning.'
+      'Developed an interactive learning platform to help students understand database concepts and practice SQL through structured learning resources.',
+      'Worked on a React-based frontend using Vite, focusing on interactive learning resources, reusable components, and user-friendly navigation.',
+      'Gained practical experience in React development, component-based architecture, SQL concepts, frontend integration, and educational application design.'
     ],
-    challenges: 'Optimizing execution plans for nested subqueries and multi-level JOIN operations to maximize data retrieval efficiency on normalized schemas.',
-    architecture: 'Relational DBMS (MySQL / PostgreSQL / SQLite) with structured schema design, relational constraints, indexing, and optimized SQL stored routines.'
+    challenges: 'Designing reusable educational components and clear navigation flows that make relational database theory and SQL practice approachable for learners.',
+    architecture: 'Modular React frontend bundled with Vite featuring structured SQL learning modules, interactive UI components, and client-side state management.'
   },
 ];
 

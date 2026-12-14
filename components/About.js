@@ -234,13 +234,13 @@ export default function About() {
                 <p>B.Tech in IT at CHARUSAT, Gujarat (2024 – 2028 Expected, CGPA: 7.78).</p>
               </InfoCard>
               <InfoCard>
-                <h4>Core Focus</h4>
-                <p>Full-Stack Web Dev (FastAPI/React), AI &amp; Vision (OCR, OpenCV), DBMS &amp; DSA.</p>
+                <h4>Experience &amp; Roles</h4>
+                <p>Cybersecurity Intern at CodeAlpha &amp; UGSF Student Contributor; Full-Stack Web Dev, DBMS &amp; DSA.</p>
               </InfoCard>
             </InfoGrid>
             <Stats>
               <StatItem>
-                <h3>180+</h3>
+                <h3>210+</h3>
                 <p>DSA Problems Solved</p>
               </StatItem>
               <StatItem>
@@ -248,7 +248,7 @@ export default function About() {
                 <p>CGPA (CHARUSAT)</p>
               </StatItem>
               <StatItem>
-                <h3>2+</h3>
+                <h3>3+</h3>
                 <p>Featured Projects</p>
               </StatItem>
             </Stats>

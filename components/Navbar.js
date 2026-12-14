@@ -133,6 +133,7 @@ const links = [
   { label: 'Skills', href: '#skills' },
   { label: 'Activity', href: '#activity' },
   { label: 'Projects', href: '#projects' },
+  { label: 'Experience', href: '#experience' },
   { label: 'Contact', href: '#contact' },
 ];
 

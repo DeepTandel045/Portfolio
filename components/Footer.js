@@ -89,7 +89,7 @@ export default function Footer() {
     <FooterWrapper>
       <Logo href="#hero">DeepTandel.dev</Logo>
       <NavRow>
-        {['About', 'Skills', 'Activity', 'Projects', 'Contact'].map((l) => (
+        {['About', 'Skills', 'Activity', 'Projects', 'Experience', 'Contact'].map((l) => (
           <NavLink key={l} href={`#${l.toLowerCase()}`}>
             {l}
           </NavLink>

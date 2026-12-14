@@ -4,18 +4,22 @@ import styled from 'styled-components';
 
 const Wrapper = styled.section`
   padding: 6rem 2rem;
-  background: rgba(37, 99, 235, 0.04);
-  border-top: 1px solid rgba(59, 130, 246, 0.22);
-  border-bottom: 1px solid rgba(59, 130, 246, 0.22);
+  background: rgba(18, 12, 38, 0.45);
+  border-top: 1px solid rgba(255, 159, 252, 0.18);
+  border-bottom: 1px solid rgba(255, 159, 252, 0.18);
+
+  @media (max-width: 600px) {
+    padding: 4rem 1.25rem;
+  }
 `;
 
 const Inner = styled.div`
-  max-width: 1100px;
+  width: min(1120px, 92vw);
   margin: 0 auto;
 `;
 
 const SectionLabel = styled.p`
-  color: var(--accent);
+  color: #FF9FFC;
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 4px;
@@ -26,12 +30,12 @@ const SectionLabel = styled.p`
 const SectionTitle = styled.h2`
   font-size: clamp(1.8rem, 4vw, 2.8rem);
   font-weight: 800;
-  color: var(--text);
+  color: #f8fafc;
   margin-bottom: 3rem;
   font-family: var(--font-display), sans-serif;
 
   span {
-    background: linear-gradient(90deg, var(--accent), var(--accent-2));
+    background: linear-gradient(90deg, #FF9FFC, #B497CF);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
@@ -51,7 +55,7 @@ const TwoCol = styled.div`
 const ColTitle = styled.h3`
   font-size: 1.2rem;
   font-weight: 700;
-  color: var(--accent-2);
+  color: #B497CF;
   margin-bottom: 1.8rem;
   display: flex;
   align-items: center;
@@ -69,7 +73,7 @@ const Timeline = styled.div`
     left: 0;
     width: 2px;
     height: 100%;
-    background: linear-gradient(180deg, var(--accent), var(--accent-2), transparent);
+    background: linear-gradient(180deg, #FF9FFC, #5227FF, transparent);
   }
 `;
 
@@ -85,18 +89,18 @@ const TimelineItem = styled.div`
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    background: linear-gradient(135deg, #FF9FFC, #5227FF);
     transform: translateX(-4px);
-    box-shadow: 0 0 10px rgba(55, 214, 161, 0.5);
+    box-shadow: 0 0 10px rgba(255, 159, 252, 0.5);
   }
 `;
 
 const ItemPeriod = styled.span`
   display: inline-block;
   padding: 0.2rem 0.9rem;
-  background: rgba(55, 214, 161, 0.1);
-  border: 1px solid rgba(55, 214, 161, 0.25);
-  color: var(--accent);
+  background: rgba(255, 159, 252, 0.12);
+  border: 1px solid rgba(255, 159, 252, 0.28);
+  color: #FF9FFC;
   border-radius: 50px;
   font-size: 0.75rem;
   font-weight: 600;
@@ -104,14 +108,14 @@ const ItemPeriod = styled.span`
 `;
 
 const ItemTitle = styled.h4`
-  color: var(--text);
+  color: #f8fafc;
   font-size: 1rem;
   font-weight: 700;
   margin-bottom: 0.25rem;
 `;
 
 const ItemOrg = styled.p`
-  color: var(--accent-2);
+  color: #B497CF;
   font-size: 0.9rem;
   font-weight: 600;
   margin-bottom: 0.5rem;
@@ -128,7 +132,7 @@ const ItemOrg = styled.p`
 `;
 
 const ItemDesc = styled.p`
-  color: var(--muted);
+  color: #cbd5e1;
   font-size: 0.88rem;
   line-height: 1.7;
 `;
@@ -157,10 +161,16 @@ const CertiBadge = styled.a`
 
 const experiences = [
   {
+    period: 'Achievement',
+    title: 'UGSF Student Contributor',
+    org: 'Departmental Digital Initiatives',
+    desc: 'Contributing to departmental digital initiatives through website development, maintenance, and technical support for faculty.',
+  },
+  {
     period: 'Ongoing',
-    title: '180+ Coding Problems Solved',
-    org: 'LeetCode (160+), GeeksforGeeks & HackerRank',
-    desc: 'Solved 180+ algorithmic problems across platforms demonstrating strong proficiency in Data Structures & Algorithms, Problem Solving, C++, and Python.',
+    title: '210+ Coding Problems Solved',
+    org: 'LeetCode, GeeksforGeeks & HackerRank',
+    desc: 'Solved 210+ coding problems across LeetCode, GeeksforGeeks, and HackerRank, demonstrating strong proficiency in Data Structures & Algorithms, Problem Solving, C, and C++.',
   },
   {
     period: '2025',
@@ -177,7 +187,13 @@ const experiences = [
   },
 ];
 
-const education = [
+const educationAndInternships = [
+  {
+    period: 'Internship · Cybersecurity',
+    title: 'Cybersecurity Intern',
+    org: 'CodeAlpha',
+    desc: 'Completed a cybersecurity internship at CodeAlpha, gaining practical exposure to cybersecurity concepts and security assessment practices, exploring security tools and vulnerabilities, and strengthening technical problem-solving.',
+  },
   {
     period: '2024 – 2028 (Expected)',
     title: 'B.Tech in Information Technology',
@@ -204,13 +220,13 @@ export default function Experience() {
       <Inner>
         <SectionLabel>My journey</SectionLabel>
         <SectionTitle>
-          Education &amp; <span>Achievements</span>
+          Experience, Education &amp; <span>Achievements</span>
         </SectionTitle>
         <TwoCol>
           <div>
-            <ColTitle>🎓 Education</ColTitle>
+            <ColTitle>💼 Internship &amp; Education</ColTitle>
             <Timeline>
-              {education.map((e) => (
+              {educationAndInternships.map((e) => (
                 <TimelineItem key={e.title}>
                   <ItemPeriod>{e.period}</ItemPeriod>
                   <ItemTitle>{e.title}</ItemTitle>
