@@ -252,7 +252,7 @@ export default function About() {
                 <p>Featured Projects</p>
               </StatItem>
             </Stats>
-            <ResumeBtn href="/resume.pdf?v=20261214" download="Deep_Tandel_Resume.pdf" rel="noopener noreferrer">
+            <ResumeBtn href="/resume.pdf?v=20261214-2" download="Deep_Tandel_Resume.pdf" rel="noopener noreferrer">
               Download Resume
             </ResumeBtn>
           </TextBlock>
